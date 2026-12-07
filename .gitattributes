@@ -1,0 +1,13 @@
+* text=auto
+electron-app-reverse-engineering/** text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.ps1 text eol=lf
+CHECKSUMS.sha256 text eol=lf
+LICENSE text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+dist/*.skill binary
+dist/*.zip binary
+dist/*.tar.gz binary
